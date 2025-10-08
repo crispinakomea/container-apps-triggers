@@ -16,7 +16,7 @@ def blob_trigger(myblob: func.InputStream):
 # Ref: aka.ms/functions-sdk-blob-python
 #
 # import azurefunctions.extensions.bindings.blob as blob
-# @app.blob_trigger(arg_name="client", path="images",
+# @app.blob_trigger(arg_name="client", path="mycontainer",
 #                   connection="uks5e2e7st_STORAGE")
 # def blob_trigger(client: blob.BlobClient):
 #     logging.info(
