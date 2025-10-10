@@ -17,7 +17,7 @@ def blob_trigger(myblob: func.InputStream):
 #
 # import azurefunctions.extensions.bindings.blob as blob
 # @app.blob_trigger(arg_name="client", path="mycontainer",
-#                   connection="uks5e2e7st_STORAGE")
+#                   connection="AzureWebJobsStorage")
 # def blob_trigger(client: blob.BlobClient):
 #     logging.info(
 #         f"Python blob trigger function processed blob \n"

@@ -4,7 +4,7 @@ import logging
 app = func.FunctionApp()
 
 @app.service_bus_topic_trigger(arg_name="azservicebus", subscription_name="mysubscription", topic_name="mysbtopic",
-                               connection="RootManageSharedAccessKey") 
+                               connection="ServiceBusConnection") 
 def servicebus_topic_trigger(azservicebus: func.ServiceBusMessage):
     logging.info('Python ServiceBus Topic trigger processed a message: %s',
                 azservicebus.get_body().decode('utf-8'))
@@ -17,7 +17,7 @@ def servicebus_topic_trigger(azservicebus: func.ServiceBusMessage):
 # import azurefunctions.extensions.bindings.servicebus as servicebus
 # @app.service_bus_topic_trigger(arg_name="receivedmessage",
 #                                topic_name="mysbtopic",
-#                                connection="uks5e2e7sbns_SERVICEBUS",
+#                                connection="ServiceBusConnection",
 #                                subscription_name="mysubscription")
 # def servicebus_topic_trigger(receivedmessage: servicebus.ServiceBusReceivedMessage):
 #     logging.info("Python ServiceBus topic trigger processed message.")
